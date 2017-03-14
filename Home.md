@@ -1,5 +1,6 @@
 ### Information
 'Spitter' is project from book 'Spring in Action' (3th edition)
+
 Project was developed on gradle 1.7
 
 ### Issue
